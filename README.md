@@ -57,7 +57,6 @@ Created custom measures using **DAX**:
 
 ## 🖼️ Dashboard Preview
 ![Dashboard](images/dashboard.png)
-*(Add your screenshot here – e.g., from Power BI report)*  
 
 ---
 
